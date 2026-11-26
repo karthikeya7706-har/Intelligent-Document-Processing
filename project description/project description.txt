@@ -1,0 +1,9 @@
+Intelligent Document Processing (IDP) Using Deep Learning 
+
+Developed an Intelligent Document Processing system using deep learning to automatically classify document images into 16 categories, including invoices, resumes, emails, letters, forms and scientific publications. 
+
+Implemented and compared six deep learning architectures: Custom CNN, ResNet18, MobileNetV2, EfficientNet-B0, ConvNeXt-Tiny and Microsoft DiT. Applied transfer learning and fine-tuning to pretrained architectures and evaluated their performance using accuracy, precision, recall and F1-score. 
+
+Used the RVL-CDIP Mini dataset containing 4,000 document images, divided into training, validation and testing sets using an 80:10:10 ratio. Microsoft DiT achieved the highest observed accuracy of 91% on the test subset. 
+
+The system also incorporates OCR-based text extraction, key information identification (dates, email addresses, phone numbers and monetary values), and TF-IDF-based important sentence extraction to support automated document understanding.
